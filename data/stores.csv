@@ -1,0 +1,26 @@
+store_id,store_name,city,store_type,store_size,income_index,footfall_index
+S001,Jayanagar,Bengaluru,Premium,5,0.95,3.38
+S002,Indiranagar,Bengaluru,Premium,5,0.95,3.38
+S003,Koramangala,Bengaluru,Premium,5,0.9,3.36
+S004,Whitefield,Bengaluru,Premium,5,0.9,3.36
+S005,Malleshwaram,Bengaluru,Premium,4,0.85,2.7399999999999998
+S006,Rajajinagar,Bengaluru,Mass,4,0.75,2.7
+S007,Electronic City,Bengaluru,Mass,4,0.8,2.7199999999999998
+S008,Yelahanka,Bengaluru,Mass,3,0.7,2.0799999999999996
+S009,Mysuru Central,Mysuru,Mass,4,0.7,2.6799999999999997
+S010,Mysuru North,Mysuru,Mass,3,0.65,2.0599999999999996
+S011,Hubballi Main,Hubballi,Mass,4,0.65,2.66
+S012,Hubballi East,Hubballi,Mass,3,0.6,2.04
+S013,Tumakuru Central,Tumakuru,Value,3,0.55,2.02
+S014,Tumakuru North,Tumakuru,Value,3,0.5,1.9999999999999998
+S015,Davangere Main,Davangere,Value,3,0.5,1.9999999999999998
+S016,Davangere East,Davangere,Value,2,0.45,1.38
+S017,Belagavi Central,Belagavi,Mass,4,0.65,2.66
+S018,Belagavi North,Belagavi,Value,3,0.55,2.02
+S019,Mangaluru Central,Mangaluru,Premium,4,0.75,2.7
+S020,Mangaluru North,Mangaluru,Mass,3,0.65,2.0599999999999996
+S021,Shivamogga Main,Shivamogga,Value,3,0.55,2.02
+S022,Ballari Central,Ballari,Value,3,0.5,1.9999999999999998
+S023,Kalaburagi Main,Kalaburagi,Value,3,0.5,1.9999999999999998
+S024,Hassan Central,Hassan,Value,2,0.45,1.38
+S025,Udupi Central,Udupi,Mass,3,0.6,2.04

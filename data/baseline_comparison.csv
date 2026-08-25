@@ -1,0 +1,3 @@
+method,allocated_units,allocation_value,budget_used_pct
+Our ML + EOL Method,2240,39995500,99.98875000000001
+Naive Baseline,385,39996000,99.99
